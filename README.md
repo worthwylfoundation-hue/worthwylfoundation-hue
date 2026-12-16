@@ -1,16 +1,23 @@
-## Hi there 👋
+# William Wyl Mathes
 
-<!--
-**worthwylfoundation-hue/worthwylfoundation-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of WorthWyl Foundation. I build governed AI systems focused on safety, evaluation, and human oversight.
 
-Here are some ideas to get you started:
+## Focus areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI governance and safety
+- Model evaluation
+- Metacognitive systems
+- Creator and operator tooling
+- Offline and on-device AI
+
+## Selected work
+
+- Liberty Kernel
+- WorthWyl AI
+- Miracle Metacognitive Memory
+- Miracle Metacognitive Mapper
+- WorthWyl Studio
+- WorthWyl Commander Console
+- WorthWyl Offline AI
+
+Most development is currently private. This profile README is the public overview; project details are shared selectively.
