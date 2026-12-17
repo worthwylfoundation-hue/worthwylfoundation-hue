@@ -1,23 +1,35 @@
 # William Wyl Mathes
 
-Founder of WorthWyl Foundation. I build governed AI systems focused on safety, evaluation, and human oversight.
+## Liberty Governance
 
-## Focus areas
+Liberty Governance is an authority layer for AI systems. Intelligence is not authority.
 
-- AI governance and safety
-- Model evaluation
-- Metacognitive systems
-- Creator and operator tooling
-- Offline and on-device AI
+Formerly Convertible Cranium.
 
-## Selected work
+## Stack
 
-- Liberty Kernel
-- WorthWyl AI
-- Miracle Metacognitive Memory
-- Miracle Metacognitive Mapper
-- WorthWyl Studio
-- WorthWyl Commander Console
-- WorthWyl Offline AI
+- Imperial — evidence
+- Guardian — constitutional
+- Liberty Kernel — bottleneck
+- Miracle Memory
+- Miracle Subconscious
+- Miracle Mapper
+- Coma
 
-Most development is currently private. This profile README is the public overview; project details are shared selectively.
+## Status
+
+MVP, pre-revenue. Raising a $250k pre-seed.
+
+Intellectual property is held in the founder's name, William Wyl Mathes.
+
+Most development is currently private. Project details are shared selectively.
+
+## Contact
+
+Henderson, NV
+
+wylmathesmedia@gmail.com · 702-706-3543
+
+---
+
+WorthWyl Wisdom is a separate project.
